@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+server/data/
+server/uploads/scripts/
+server/uploads/proofs/
+server/uploads/deliveries/
+dIBUJOS QUE TENEMOS DERECHOS/
+*.log
